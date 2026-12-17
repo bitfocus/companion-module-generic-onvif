@@ -3,7 +3,7 @@
 	"name": "generic-onvif",
 	"shortname": "onvif",
 	"description": "Companion module for ONVIF devices",
-	"version": "1.1.0",
+	"version": "1.1.1",
 	"license": "MIT",
 	"repository": "git+https://github.com/bitfocus/companion-module-generic-onvif.git",
 	"bugs": "https://github.com/bitfocus/companion-module-generic-onvif/issues",
